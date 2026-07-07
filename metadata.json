@@ -1,0 +1,6 @@
+{
+  "name": "AttendFlo",
+  "description": "Multi-calendar attendance logger for students to track classes and fee ledgers across multiple teachers and tutors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

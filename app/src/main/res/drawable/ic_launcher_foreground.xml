@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Shadow of the Calendar Card -->
+    <path
+        android:fillColor="#152C2523"
+        android:pathData="M29,32h50c4,0 7,3 7,7v32c0,4 -3,7 -7,7h-50c-4,0 -7,-3 -7,-7v-32c0,-4 3,-7 7,-7z" />
+
+    <!-- Calendar Card Base (White) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,30h50c4,0 7,3 7,7v32c0,4 -3,7 -7,7h-50c-4,0 -7,-3 -7,-7v-32c0,-4 3,-7 7,-7z" />
+
+    <!-- Calendar Header Bar (Flo Coral) -->
+    <path
+        android:fillColor="#F07060"
+        android:pathData="M28,30h50c4,0 7,3 7,7v10h-64v-10c0,-4 3,-7 7,-7z" />
+
+    <!-- Binder Rings -->
+    <path
+        android:fillColor="#B0B0B0"
+        android:pathData="M38,23h4v12h-4z M66,23h4v12h-4z" />
+
+    <!-- Dollar Sign ($) representing financials & pay cycles, drawn elegantly in green (#4A8B67) -->
+    <path
+        android:fillColor="#4A8B67"
+        android:pathData="M54,50c-3,0 -5,2 -5,5c0,3 2,4 5,5s5,2 5,5s-2,5 -5,5c-2,0 -4,-1 -4.7,-3l-2.3,1c1,2.5 3.3,4 6,4.3v2.7h2v-2.7c3,-0.3 5,-2.3 5,-5c0,-3 -2,-4 -5,-5s-5,-2 -5,-5s2,-5 5,-5c2,0 3.8,1 4.5,2.7l2.2,-1c-0.8,-2.5 -3,-4 -5.7,-4.4v-2.6h-2v2.6z" />
+
+    <!-- Tiny calendar dots at the bottom representing logged sessions -->
+    <path
+        android:fillColor="#F07060"
+        android:pathData="M34,70a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#F07060"
+        android:pathData="M44,70a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#CCCCCC"
+        android:pathData="M54,70a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#CCCCCC"
+        android:pathData="M64,70a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#CCCCCC"
+        android:pathData="M74,70a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>
